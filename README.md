@@ -41,7 +41,7 @@ export class StillAppSetup extends StillAppMixin(Components) {
 
         // Setting the component to be prefetched
         this.addPrefetch({
-            component: '@still-treeview/StillTreeView',
+            component: '@treeview/StillTreeView',
             assets: ["tree-view.css"]
         });
 
@@ -66,7 +66,7 @@ The JSON Data.
 
 ```js
 import { ViewComponent } from "../../@still/component/super/ViewComponent.js";
-import { StillTreeView } from "../../@still/vendors/still-treeview/StillTreeView.js";
+import { StillTreeView } from "../../@still/vendors/treeview/StillTreeView.js";
 
 export class HomeComponent extends ViewComponent {
 
@@ -82,7 +82,7 @@ export class HomeComponent extends ViewComponent {
         <div>
             <st-element 
                 proxy="tviewProxy"
-                component="@still-treeview/StillTreeView">
+                component="@treeview/StillTreeView">
             </st-element>
         </div>
     `;
@@ -134,7 +134,7 @@ export class HomeComponent extends ViewComponent {
 We can also add the nodes dynamically making it more flexible to work with data from the application flow (e.g. Database, API).
 ```js
 import { ViewComponent } from "../../../@still/component/super/ViewComponent.js";
-import { StillTreeView } from "../../../@still/vendors/still-treeview/StillTreeView.js";
+import { StillTreeView } from "../../../@still/vendors/treeview/StillTreeView.js";
 
 export class DynamicLoadedTree extends ViewComponent {
 
@@ -150,7 +150,7 @@ export class DynamicLoadedTree extends ViewComponent {
         <div>
             <st-element 
         	proxy="tviewProxy"
-        	component="@still-treeview/StillTreeView">
+        	component="@treeview/StillTreeView">
             </st-element>
         </div>
     `;
@@ -194,7 +194,7 @@ export class DynamicLoadedTree extends ViewComponent {
 #### Adding Data/Nodes with HTML and event binding
 ```js
 import { ViewComponent } from "../../../@still/component/super/ViewComponent.js";
-import { StillTreeView } from "../../../@still/vendors/still-treeview/StillTreeView.js";
+import { StillTreeView } from "../../../@still/vendors/treeview/StillTreeView.js";
 
 export class TreeWithHTMLContent extends ViewComponent {
 
@@ -209,7 +209,7 @@ export class TreeWithHTMLContent extends ViewComponent {
 	<div>
 	    <st-element 
                 proxy="tviewProxy"
-                component="@still-treeview/StillTreeView">
+                component="@treeview/StillTreeView">
             </st-element>
 	</div>
     `;
