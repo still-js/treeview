@@ -2,12 +2,18 @@
 
 The StillTreeView is a Still vendor component based on <a href="https://iamkate.com/code/tree-views/">imkate's</a> implementation which is a pure and 100% vanilla CSS. The Still.js implementation allows the building of tree in a dynamic way as well as by specifying a JSON with the structure and intended hierarchy.
 
+# Table of Contents
+1. [Instalation](#instalation)
+2. [Setup the prefetch in the Still.js Application level](#setup-the-prefetch-in-the-stilljs-application-level)
+3. [Adding Data from JSON to the Tree](#adding-data-from-json-to-the-tree)
+4. [Adding Data or Nodes Dynamically to the Tree](#adding-data-or-nodes-dynamically-to-the-tree)
+5. [Clone the git repository and run the sample](#clone-the-git-repository-and-run-the-sample)
 
 <br/>
 
 #### Instalation
 
-This dependency installation is to be done inside a Still.js project, hence it's by using <a href="https://www.npmjs.com/package/@stilljs/cli?ref=pkgstats.com" target="_blank">still CLI tool</a>.
+This dependency installation is to be done inside a Still.js project, hence we need to use the <a href="https://www.npmjs.com/package/@stilljs/cli?ref=pkgstats.com" target="_blank">still CLI tool</a>.
 
 ```
 stilljs install @stilljs/treeview
@@ -16,7 +22,7 @@ stilljs install @stilljs/treeview
 <br>
 
 
-#### Setup the prefetch in the Still.js Application level
+#### Setup the prefetch in the Stilljs Application level
 Once installed the component will be placed inside `@still/vendors/` folder. The `StillAppSetup` class is the `config/app-setup.js` file. 
 
 StrillTreeView setup is being done from line 12 to 16, on line 19 we are running the prefetc as it's needed.
@@ -124,7 +130,7 @@ export class HomeComponent extends ViewComponent {
 <br>
 <br>
 
-#### Adding Data/Nodes Dynamically to the Tree
+#### Adding Data or Nodes Dynamically to the Tree
 We can also add the nodes dynamically making it more flexible to work with data from the application flow (e.g. Database, API).
 ```js
 import { ViewComponent } from "../../../@still/component/super/ViewComponent.js";
@@ -253,6 +259,21 @@ export class TreeWithHTMLContent extends ViewComponent {
 <br>
 <br>
 
+
+### Clone the git repository and run the sample
+Got to the <a href="https://github.com/still-js/treeview" target="_blank">Still.js TreeView</a> GitHub repository, clone or download it, follow the bellow instrcutions to run it.
+
+```py
+cd examples/vendors-poc
+st serve
+
+# The different examples are under the follow URLs:
+# /HomeComponent
+# /dynamic-loaded-tree
+# /tree-with-htmlc-ontent 
+```
+
+PS: This is a sample Still.js project which implements the TreeView component, as it does not work in another context.
 
 <br>
 <br>
