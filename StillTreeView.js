@@ -166,11 +166,11 @@ export class StillTreeView extends ViewComponent {
 		if(!data) data = this.#treeNodes;
 		
 		if(!this.#wasTreeLoaded){
-			this.parseAndPresentTreeData(data);
+			this.parseAndPresentTreeData(JSON.parse(this.parseEvents(JSON.stringify(data))));
 			this.#wasTreeLoaded = true;
 		}else{
 			//this.dataSource = data;
-			const treeData = Object.values(data);
+			const treeData = JSON.parse(this.parseEvents(JSON.stringify(Object.values(data))));
 			this.parseAndPresentTreeData(treeData);
 		}
 

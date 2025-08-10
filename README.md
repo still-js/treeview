@@ -244,7 +244,7 @@ export class TreeWithHTMLContent extends ViewComponent {
         grandChild.addChild({ content: 'Grand Grand Child' });
     }
 
-    //Method tha is bound to the tree nodes
+    //Method that is bound to the tree nodes
     printOnAlert(event, text){
         event.preventDefault();
         alert(text);
